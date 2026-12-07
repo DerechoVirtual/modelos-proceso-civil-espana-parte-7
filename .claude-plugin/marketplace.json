@@ -1,0 +1,28 @@
+{
+  "name": "modelos-proceso-civil-espana-parte-7",
+  "owner": {
+    "name": "Derecho Virtual",
+    "url": "https://jurisprudenciator.lexiaipro.org"
+  },
+  "metadata": {
+    "description": "Escritos procesales civiles: 50 formularios revisados el 17-11-2026, cada uno convertido en una skill que lo rellena paso a paso (demanda, contestación, prueba, vista, recusación, encabezamientos). Parte 7 de 8: escritos de trámite (parte), actos y resoluciones de la administración o del órgano judicial, contratos, escrituras y documentos (parte). Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "modelos-proceso-civil-espana-parte-7",
+      "source": "./",
+      "description": "Escritos procesales civiles: 50 formularios revisados el 17-11-2026, cada uno convertido en una skill que lo rellena paso a paso (demanda, contestación, prueba, vista, recusación, encabezamientos). Parte 7 de 8: escritos de trámite (parte), actos y resoluciones de la administración o del órgano judicial, contratos, escrituras y documentos (parte). Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+      "version": "1.0.0",
+      "category": "legal",
+      "keywords": [
+        "jurisprudenciator",
+        "legal",
+        "españa",
+        "formularios",
+        "modelos",
+        "escritos-procesales-civiles"
+      ]
+    }
+  ]
+}
